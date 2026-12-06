@@ -9,8 +9,8 @@ A portable Windows trainer for **Kingdom Rush 6.4.46 on Steam**. Adjust gold inc
 ## Quick start
 
 1. Download `KingdomRushGoldTrainer.exe` from this repository's **Releases**.
-2. Launch Kingdom Rush through Steam and enter a level.
-3. Open the trainer, click **连接游戏** (Connect), then use the slider or +/− buttons.
+2. Open the trainer and click **连接游戏** (Connect). The game and trainer can be opened in either order.
+3. Launch the game through Steam and enter a level. The trainer waits until the level is ready and applies the selected multiplier. Use the slider, plus/minus buttons, or arrow keys to adjust it.
 
 **恢复 1 倍** resets income while keeping the connection. **断开连接** or closing the trainer restores future income to 1×. Earned gold and saved progress remain. If the trainer stops unexpectedly, the heartbeat timeout restores 1× after approximately 2.5 seconds.
 
